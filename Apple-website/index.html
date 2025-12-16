@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apple Site Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header>
+        <img src="/images/logo.png" alt="" class="logo">
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#">Accueil</a></li>
+                <li><a href="#">Produits</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">A Propos</a></li>
+                <div class="close-mobile-menu"></div>
+            </ul>
+        </nav>
+        <div class="burger toggle"></div>
+    </header>
+
+    <div class="hero">
+        <div class="texte">
+            <h1>VOS IDEES. SA MAGIE. <span>DU GENIE !</span></h1>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Perspiciatis deleniti facere sit eius id odio excepturi autem voluptates odit! Nesciunt alias quos voluptatibus minima odio fugit ad omnis sunt harum.
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Perspiciatis deleniti facere sit eius id odio excepturi autem voluptates odit! Nesciunt alias quos voluptatibus minima odio fugit ad omnis sunt harum.
+            </p>
+            <button>Voir le produit</button>
+        </div>
+        <img src="/images/image1.png" alt="" class="hero_img phone">
+    </div>
+    <div class="choise">
+        <img src="/images/image1.png" alt="" id="phone1" onclick="changerImg('/images/image1.png');changerbg('#fff')">
+        <img src="/images/image2.png" alt="" id="phone2" onclick="changerImg('/images/image2.png');changerbg('rgba(224, 218, 164, 0.81)')">
+        <img src="/images/image1.png" alt="" id="phone3" onclick="changerImg('/images/image3.png');changerbg('rgba(0, 0, 0, 0.25)')">
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
